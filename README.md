@@ -21,7 +21,6 @@ This is a sample repository created to practice using GitHub. The goal of this p
 ## Tools Used
 
 - GitHub
-- Markdown
 
 ## Files Used
 
